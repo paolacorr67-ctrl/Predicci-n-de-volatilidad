@@ -71,6 +71,13 @@ El repositorio utiliza una arquitectura modular para la gestión de datos, el de
 ├── README.md
 └── setup.cfg
 ```
+## Equipo
+
+- Natalia Paola Alvarado
+- Sergio Rafael Rada
+- Juan Camilo Mandoza
+- Miguel Ángel Pérez 
+
 
 ## Licencia
 
